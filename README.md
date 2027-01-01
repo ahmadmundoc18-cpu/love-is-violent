@@ -1,10 +1,10 @@
 # Love is Violent
 
-![The title page: cut-out letters, a poppy and a stamp on pink paper](title.jpg)
+[![The title page: cut-out letters, a poppy and a stamp on pink paper](title.jpg)](https://ahmadmundoc18-cpu.github.io/love-is-violent/)
 
 A film of 3 minutes and 18 seconds, made of torn paper in pink and blue. A piece of prose is pasted together from ripped clippings and cut-out letters, next to stacks of about 490 photos and six short video clips, with old stamps, playing cards, flowers and prints in between. Every picture lands on the beat or the half beat of the song. Nothing slides, drops or tears: one moment it is not there, the next moment it is.
 
-**Watch it:** the film is attached to the [latest release](../../releases/latest) (1920 × 1080, with sound).
+**[Watch it here](https://ahmadmundoc18-cpu.github.io/love-is-violent/)**, with sound. The sharpest copy (1920 × 1080) is attached to the [latest release](../../releases/latest).
 
 ## The look
 
@@ -53,9 +53,9 @@ python tools/words.py private/prose.txt         checks the film against the text
 
 Faces and cut-outs were found with models that run on the computer itself. The film was made with [Claude Code](https://claude.com/claude-code), which also looked at test pages.
 
-## Before sharing it
+## Rights
 
-- The film shows two real people. Ask both of them before making this repository public.
-- The full text is inside `story.py`, so making the repository public also publishes the words.
-- The song belongs to whoever recorded it. Check the rights before posting the film anywhere public.
+- The photos and the words are private work. Please do not copy or repost them.
+- Names on badges, cards and letters in the photos are blurred on purpose.
+- The song belongs to whoever recorded it.
 - The code is here to read. It has no licence for reuse.
